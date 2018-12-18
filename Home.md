@@ -1,1 +1,5 @@
-Welcome to the FlickrGallery wiki!![](https://drive.google.com/open?id=15z4XiOmwrag6N4aUMti69tWuFvYMMnY-)
+Welcome to the FlickrGallery wiki!!
+![](https://tcptutor.com/wp-content/uploads/2018/12/Screenshot_20181219-004108.png)
+![](https://tcptutor.com/wp-content/uploads/2018/12/Screenshot_20181219-022319.png)
+![](https://tcptutor.com/wp-content/uploads/2018/12/Screenshot_20181219-022311.png)
+![](https://tcptutor.com/wp-content/uploads/2018/12/Screenshot_20181219-004112.png)
